@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Book of Mormon – Annotated Study Edition</title>
+  <meta name="theme-color" content="#1e2a4a">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Study BoM">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-light">
+  <header class="topbar">
+    <div class="topbar-row">
+      <button class="icon-btn" id="menuBtn" aria-label="Open table of contents">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <h1 id="chapterTitle">Book of Mormon</h1>
+      <span class="page-badge" id="pageBadge" hidden></span>
+    </div>
+    <div class="topbar-row tools">
+      <button class="tool-btn" id="notesBtn"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 5h16v11H8l-4 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg> Notes</button>
+      <button class="tool-btn" id="annotBtn" aria-pressed="true" title="Show/hide bracketed annotations"><i>[a]</i></button>
+      <button class="tool-btn" id="goPageBtn" title="Go to page number">Pg #</button>
+      <div class="theme-switch" role="group" aria-label="Theme">
+        <button data-theme="light" aria-label="Light">☀️</button>
+        <button data-theme="sepia" aria-label="Sepia">📜</button>
+        <button data-theme="dark" aria-label="Dark">🌙</button>
+      </div>
+    </div>
+    <div class="search-wrap">
+      <input type="search" id="searchInput" placeholder="Search verses or notes…" autocomplete="off">
+      <div class="search-results" id="searchResults" hidden></div>
+    </div>
+  </header>
+
+  <main id="reader" tabindex="-1"></main>
+
+  <nav class="bottom-nav">
+    <button id="prevBtn">‹ Prev</button>
+    <button id="tocBtn">Chapters</button>
+    <button id="nextBtn">Next ›</button>
+  </nav>
+
+  <!-- Table of contents drawer -->
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-title">Book of Mormon</div>
+        <div class="drawer-sub">Annotated Study Edition</div>
+      </div>
+      <button class="icon-btn" id="closeDrawer" aria-label="Close">✕</button>
+    </div>
+    <div class="drawer-body" id="tocList"></div>
+    <div class="drawer-foot">
+      <span id="progressText"></span>
+      <span class="foot-actions">
+        <button id="exportBtn">Back up notes</button>
+        <label class="file-btn">Restore<input type="file" id="importInput" accept="application/json" hidden></label>
+      </span>
+    </div>
+  </aside>
+
+  <!-- Verse action sheet -->
+  <div class="sheet" id="sheet" aria-hidden="true">
+    <div class="sheet-grip"></div>
+    <div class="sheet-ref" id="sheetRef"></div>
+    <div class="swatches" id="swatches">
+      <button data-c="yellow" aria-label="Yellow"></button>
+      <button data-c="green" aria-label="Green"></button>
+      <button data-c="blue" aria-label="Blue"></button>
+      <button data-c="pink" aria-label="Pink"></button>
+      <button data-c="" aria-label="Remove highlight" class="none">✕</button>
+    </div>
+    <textarea id="noteInput" rows="3" placeholder="Add your personal note…"></textarea>
+    <div class="sheet-actions">
+      <button id="copyBtn" class="ghost">Copy verse</button>
+      <button id="saveNoteBtn" class="primary">Save note</button>
+    </div>
+  </div>
+
+  <!-- Notes panel -->
+  <div class="panel" id="notesPanel" aria-hidden="true">
+    <div class="panel-head">
+      <strong>My Notes &amp; Highlights</strong>
+      <button class="icon-btn" id="closeNotes" aria-label="Close">✕</button>
+    </div>
+    <div class="panel-body" id="notesList"></div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
