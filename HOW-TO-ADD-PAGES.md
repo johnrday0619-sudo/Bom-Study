@@ -24,6 +24,7 @@ A chapter looks like this:
 | `{ "c": "…", "dropcap": true }` | Red commentary (chapter introductions) |
 | `{ "n": "…" }` | Smaller gray teaching notes between verses |
 | `{ "box": "…", "ornament": true }` | Shaded side box |
+| `{ "q": "…", "ref": "Jeremiah 9:2–3" }` | A quoted scripture passage inside the notes |
 | `{ "banner": "Nephi", "pre": "The First Book of" }` | Book title |
 | `{ "sig": ["Name", …] }` | A list of signatures |
 

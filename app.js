@@ -105,7 +105,7 @@
     return out.join("");
   }
   const plain = s => String(s).replace(/\*\*|\*/g, "").replace(/\s*\[[^\]]+\]/g, "").replace(/^##\s+/gm, "");
-  const itemText = it => it.t ?? it.p ?? it.c ?? it.n ?? it.box ?? it.h ?? "";
+  const itemText = it => it.t ?? it.p ?? it.c ?? it.n ?? it.q ?? it.box ?? it.h ?? "";
 
   // Stable keys for tappable items: verses use their number (a repeated verse gets "-2", "-3"),
   // un-numbered paragraphs use a short fingerprint of their text so keys survive later insertions.
@@ -173,6 +173,8 @@
           `<div class="tb-title">${[first, ...rest].map((line, i) => `<div class="${i === rest.length ? "tb-main" : "tb-mid"}"><span class="tb-init">${esc(line[0])}</span>${esc(line.slice(1))}</div>`).join("")}</div></div>`;
       } else if (it.c != null) {
         html += `<div class="commentary${it.dropcap ? " dropcap" : ""}" id="${id}">${block(it.c)}</div>`;
+      } else if (it.q != null) {
+        html += `<blockquote class="scripture-quote" id="${id}">${it.ref ? `<div class="sq-ref">${esc(it.ref)}</div>` : ""}${block(it.q)}</blockquote>`;
       } else if (it.n != null) {
         html += `<div class="teaching-note" id="${id}">${block(it.n)}</div>`;
       } else if (it.box != null) {
