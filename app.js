@@ -516,7 +516,30 @@
   // ---------- Start ----------
   setTheme(store.get("bom-theme", "light"));
   setAnnot(store.get("bom-annot", true));
+  let lastLoad = Date.now();
   loadAll().then(route);
+
+  // When the app comes back to the screen, quietly check for newly added pages.
+  document.addEventListener("visibilitychange", async () => {
+    if (document.visibilityState !== "visible" || Date.now() - lastLoad < 30000) return;
+    lastLoad = Date.now();
+    const before = JSON.stringify(BOOKS.map(b => data[b.id]?.chapters.map(c => [c.num, (c.content || []).length])));
+    const fresh = {};
+    await Promise.all(BOOKS.map(async b => {
+      try {
+        const res = await fetch(`data/${b.id}.json`, { cache: "no-cache" });
+        if (res.ok) fresh[b.id] = await res.json();
+      } catch (e) { /* offline: keep what we have */ }
+    }));
+    Object.entries(fresh).forEach(([id, d]) => { d.chapters = d.chapters || []; data[id] = d; });
+    const after = JSON.stringify(BOOKS.map(b => data[b.id]?.chapters.map(c => [c.num, (c.content || []).length])));
+    if (before !== after) {
+      const y = window.scrollY;
+      route();
+      window.scrollTo(0, y);
+      toast("New pages added ✨");
+    }
+  });
 
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     navigator.serviceWorker.register("sw.js").catch(() => {});

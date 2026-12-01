@@ -1,5 +1,5 @@
 // Network-first so new pages show up right away when online; cached copy is used offline.
-const CACHE = "bom-study-v1";
+const CACHE = "bom-study-v2";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "icons/icon-192.png"];
 
 self.addEventListener("install", e => {
