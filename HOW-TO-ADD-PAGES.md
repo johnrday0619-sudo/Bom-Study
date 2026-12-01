@@ -21,11 +21,20 @@ A chapter looks like this:
 | `{ "v": 8, "t": "…" }` | A numbered verse |
 | `{ "p": "…" }` | A paragraph without a verse number |
 | `{ "h": "…" }` / `{ "sub": "…" }` | A heading or an italic subheading |
-| `{ "c": "…", "dropcap": true }` | Commentary. Lines that start with `- ` become bullet points |
+| `{ "c": "…", "dropcap": true }` | Red commentary (chapter introductions) |
+| `{ "n": "…" }` | Smaller gray teaching notes between verses |
+| `{ "box": "…", "ornament": true }` | Shaded side box |
+| `{ "banner": "Nephi", "pre": "The First Book of" }` | Book title |
 | `{ "sig": ["Name", …] }` | A list of signatures |
+
+In `c`, `n` and `box` text, each new line starts a paragraph, lines starting with `1. ` make a numbered list, lines starting with `- ` make bullets, and `## ` makes a small heading.
+
+A verse that is printed twice in a chapter (like 1 Nephi 1:6–16) can simply be listed twice. Highlights for each copy are kept separately.
+
+Picture-only pages are skipped. A paragraph that runs across two pages goes on the page where it starts.
 
 Inside text, `**bold**` shows as bold and `[word]` shows as a blue annotation chip. The **[a]** button hides or shows those chips.
 
 ## Updating the live site
 
-Drag the whole folder onto Netlify (Deploys, then "drag and drop") again. Notes and highlights saved on your phone are kept.
+Netlify rebuilds the site automatically whenever new pages are saved to GitHub. Notes and highlights saved on your phone are kept.

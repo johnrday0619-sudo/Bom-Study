@@ -7,22 +7,22 @@
 
   // ---------- Book list (canonical order & chapter counts) ----------
   const BOOKS = [
-    { id: "front",           name: "Title Page & Introduction", front: true },
-    { id: "1-nephi",         name: "1 Nephi",          chapters: 22 },
-    { id: "2-nephi",         name: "2 Nephi",          chapters: 33 },
-    { id: "jacob",           name: "Jacob",            chapters: 7 },
-    { id: "enos",            name: "Enos",             chapters: 1 },
-    { id: "jarom",           name: "Jarom",            chapters: 1 },
-    { id: "omni",            name: "Omni",             chapters: 1 },
-    { id: "words-of-mormon", name: "Words of Mormon",  chapters: 1 },
-    { id: "mosiah",          name: "Mosiah",           chapters: 29 },
-    { id: "alma",            name: "Alma",             chapters: 63 },
-    { id: "helaman",         name: "Helaman",          chapters: 16 },
-    { id: "3-nephi",         name: "3 Nephi",          chapters: 30 },
-    { id: "4-nephi",         name: "4 Nephi",          chapters: 1 },
-    { id: "mormon",          name: "Mormon",           chapters: 9 },
-    { id: "ether",           name: "Ether",            chapters: 15 },
-    { id: "moroni",          name: "Moroni",           chapters: 10 },
+    { id: "front",           name: "Title Page & Introduction", full: "Book of Mormon", front: true },
+    { id: "1-nephi",         name: "1 Nephi", full: "The First Book of Nephi",          chapters: 22 },
+    { id: "2-nephi",         name: "2 Nephi", full: "The Second Book of Nephi",          chapters: 33 },
+    { id: "jacob",           name: "Jacob", full: "The Book of Jacob",            chapters: 7 },
+    { id: "enos",            name: "Enos", full: "The Book of Enos",             chapters: 1 },
+    { id: "jarom",           name: "Jarom", full: "The Book of Jarom",            chapters: 1 },
+    { id: "omni",            name: "Omni", full: "The Book of Omni",             chapters: 1 },
+    { id: "words-of-mormon", name: "Words of Mormon", full: "The Words of Mormon",  chapters: 1 },
+    { id: "mosiah",          name: "Mosiah", full: "The Book of Mosiah",           chapters: 29 },
+    { id: "alma",            name: "Alma", full: "The Book of Alma",             chapters: 63 },
+    { id: "helaman",         name: "Helaman", full: "The Book of Helaman",          chapters: 16 },
+    { id: "3-nephi",         name: "3 Nephi", full: "Third Nephi",          chapters: 30 },
+    { id: "4-nephi",         name: "4 Nephi", full: "Fourth Nephi",          chapters: 1 },
+    { id: "mormon",          name: "Mormon", full: "The Book of Mormon",           chapters: 9 },
+    { id: "ether",           name: "Ether", full: "The Book of Ether",            chapters: 15 },
+    { id: "moroni",          name: "Moroni", full: "The Book of Moroni",           chapters: 10 },
   ];
   const bookById = Object.fromEntries(BOOKS.map(b => [b.id, b]));
 
@@ -85,17 +85,43 @@
       .replace(/(^|[^*])\*(?!\s)(.+?)\*/g, "$1<em>$2</em>")
       .replace(/\[([^\]]+)\]/g, '<span class="annot">[$1]</span>');
   }
-  function block(s) {   // commentary: supports "- " bullet lines and blank-line paragraphs
-    const out = []; let list = [];
-    const flush = () => { if (list.length) { out.push("<ul>" + list.map(li => `<li>${inline(li)}</li>`).join("") + "</ul>"); list = []; } };
+  function block(s) {   // commentary: "## " heading, "1. " numbered list, "- " bullets, one paragraph per line
+    const out = []; let list = [], kind = "";
+    const flush = () => {
+      if (list.length) out.push(`<${kind}>` + list.map(li => `<li>${inline(li)}</li>`).join("") + `</${kind}>`);
+      list = []; kind = "";
+    };
     String(s).split("\n").forEach(line => {
-      if (/^\s*-\s+/.test(line)) list.push(line.replace(/^\s*-\s+/, ""));
-      else { flush(); if (line.trim()) out.push(`<span>${inline(line)}</span><br>`); }
+      const num = line.match(/^\s*(\d+)\.\s+(.*)$/), bul = line.match(/^\s*-\s+(.*)$/);
+      if (num) { if (kind !== "ol") flush(); kind = "ol"; list.push(num[2]); }
+      else if (bul) { if (kind !== "ul") flush(); kind = "ul"; list.push(bul[1]); }
+      else {
+        flush();
+        if (/^##\s+/.test(line)) out.push(`<h3>${inline(line.replace(/^##\s+/, ""))}</h3>`);
+        else if (line.trim()) out.push(`<p>${inline(line)}</p>`);
+      }
     });
     flush();
-    return out.join("").replace(/<br>$/, "");
+    return out.join("");
   }
-  const plain = s => String(s).replace(/\*\*|\*/g, "").replace(/\s*\[[^\]]+\]/g, "");
+  const plain = s => String(s).replace(/\*\*|\*/g, "").replace(/\s*\[[^\]]+\]/g, "").replace(/^##\s+/gm, "");
+  const itemText = it => it.t ?? it.p ?? it.c ?? it.n ?? it.box ?? it.h ?? "";
+
+  // Stable keys for tappable items: verses use their number (a repeated verse gets "-2", "-3"),
+  // un-numbered paragraphs use a short fingerprint of their text so keys survive later insertions.
+  function hash(str) { let h = 5381; for (const ch of str) h = (h * 33 + ch.codePointAt(0)) >>> 0; return h.toString(36); }
+  function keysFor(ch) {
+    if (ch._keys) return ch._keys;
+    const seen = {};
+    return (ch._keys = ch.content.map(it => {
+      let base;
+      if (it.v != null) base = "v" + it.v;
+      else if (it.p != null) base = "p" + hash(it.p);
+      else return null;
+      seen[base] = (seen[base] || 0) + 1;
+      return seen[base] > 1 ? `${base}-${seen[base]}` : base;
+    }));
+  }
 
   // ---------- Rendering ----------
   function render(bookId, num, target) {
@@ -126,10 +152,11 @@
       html += `<div class="banner"><span>💡</span><span><b>Tip:</b> Tap any verse to highlight it or add your own personal note. Use <b>Chapters</b> to jump anywhere.</span><button id="dismissTip" aria-label="Dismiss">✕</button></div>`;
     }
     const pages = ch.pages || ch.content.filter(i => i.page != null).map(i => i.page);
-    const verses = ch.content.filter(i => i.v != null).map(i => i.v);
-    const right = ch.headRight || (verses.length ? `Chapter ${num} (Verses ${verses[0]}–${verses[verses.length - 1]})` : (pages.length ? `Pages ${pages[0]}${pages.length > 1 ? "–" + pages[pages.length - 1] : ""}` : ""));
-    html += `<article class="card"><div class="card-head"><span>${esc(ch.headLeft || (book.front ? "Book of Mormon" : "The Book of " + book.name))}</span><span>${esc(right)}</span></div><div class="scripture">`;
+    const verses = ch.content.filter(i => i.v != null).map(i => +i.v);
+    const right = ch.headRight || (verses.length ? `Chapter ${num} (Verses ${Math.min(...verses)}–${Math.max(...verses)})` : (pages.length ? (pages.length > 1 ? `Pages ${pages[0]}–${pages[pages.length - 1]}` : `Page ${pages[0]}`) : ""));
+    html += `<article class="card"><div class="card-head"><span>${esc(ch.headLeft || (book.full || book.name))}</span><span>${esc(right)}</span></div><div class="scripture">`;
 
+    const keys = keysFor(ch);
     ch.content.forEach((it, idx) => {
       const id = `i${idx}`;
       if (it.page != null) {
@@ -140,14 +167,22 @@
         html += `<div class="sub" id="${id}">${inline(it.sub)}</div>`;
       } else if (it.sig) {
         html += `<div class="signatures${it.sig.length <= 3 ? " single" : ""}" id="${id}">${it.sig.map(n => `<div>${esc(n)}</div>`).join("")}</div>`;
+      } else if (it.banner != null) {
+        const [first, ...rest] = String(it.banner).split("\n");
+        html += `<div class="title-banner" id="${id}">${it.pre ? `<div class="tb-pre">${esc(it.pre)}</div>` : ""}` +
+          `<div class="tb-title">${[first, ...rest].map((line, i) => `<div class="${i === rest.length ? "tb-main" : "tb-mid"}"><span class="tb-init">${esc(line[0])}</span>${esc(line.slice(1))}</div>`).join("")}</div></div>`;
       } else if (it.c != null) {
         html += `<div class="commentary${it.dropcap ? " dropcap" : ""}" id="${id}">${block(it.c)}</div>`;
+      } else if (it.n != null) {
+        html += `<div class="teaching-note" id="${id}">${block(it.n)}</div>`;
+      } else if (it.box != null) {
+        html += `<div class="sidebar-box${it.dropcap ? " dropcap" : ""}" id="${id}">${it.ornament ? '<div class="ornament" aria-hidden="true">❧ ❦ ☙</div>' : ""}${block(it.box)}</div>`;
       } else if (it.img) {
         html += `<img class="page-img" id="${id}" src="${esc(it.img)}" alt="${esc(it.alt || "")}" loading="lazy">`;
       } else if (it.v != null || it.p != null) {
-        const key = it.v != null ? `v${it.v}` : `p${idx}`;
+        const key = keys[idx];
         const m = marks[markId(key)] || {};
-        html += `<div class="verse${m.c ? " hl-" + m.c : ""}" id="${it.v != null ? "v" + it.v : id}" data-key="${key}" data-idx="${idx}">` +
+        html += `<div class="verse${it.p != null ? " para" : ""}${m.c ? " hl-" + m.c : ""}" id="${key}" data-key="${key}" data-idx="${idx}">` +
           (it.v != null ? `<span class="vnum">${esc(it.v)}</span>` : "") + inline(it.t ?? it.p) +
           (m.n ? `<div class="user-note">${esc(m.n)}</div>` : "") + `</div>`;
       }
@@ -164,9 +199,9 @@
     requestAnimationFrame(() => {
       let el = null;
       // targets: "v8" = verse 8, "i12" = item 12, "p199" = page 199
-      if (target) el = document.getElementById(target[0] === "p" ? "page-" + target.slice(1) : target);
+      if (target) el = document.getElementById(target) || (/^p\d+$/.test(target) && document.getElementById("page-" + target.slice(1)));
       if (el) {
-        el.scrollIntoView({ block: "center" });
+        el.scrollIntoView({ block: el.classList.contains("page-marker") ? "start" : "center" });
         if (el.classList.contains("verse")) { el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); }
       } else window.scrollTo(0, 0);
     });
@@ -275,11 +310,12 @@
   function verseText(bookId, num, key) {
     const ch = getChapter(bookId, num);
     if (!ch) return "";
-    const it = key.startsWith("v") ? ch.content.find(i => String(i.v) === key.slice(1)) : ch.content[+key.slice(1)];
+    const idx = keysFor(ch).indexOf(key);
+    const it = ch.content[idx];
     return it ? plain(it.t ?? it.p ?? "") : "";
   }
   function refFor(bookId, num, key) {
-    return key.startsWith("v") ? `${label(bookId, num)}:${key.slice(1)}` : label(bookId, num);
+    return key.startsWith("v") ? `${label(bookId, num)}:${key.slice(1).split("-")[0]}` : label(bookId, num);
   }
 
   function openSheet(key) {
@@ -310,7 +346,7 @@
     $("#notesList").innerHTML = entries.length ? entries.map(([id, m]) => {
       const [bk, num, key] = id.split("/");
       if (!bookById[bk]) return "";
-      const target = key.startsWith("v") ? key : "i" + key.slice(1);
+      const target = key;
       return `<a class="note-item" href="#/${bk}/${encodeURIComponent(num)}/${target}">
         <div class="ref">${m.c ? `<span class="chip" style="background:var(--hl-${m.c})"></span>` : ""}${esc(refFor(bk, num, key))}</div>
         <div class="txt">${esc(verseText(bk, num, key))}</div>
@@ -339,10 +375,11 @@
     for (const s of order) {
       const ch = getChapter(s.book, s.num);
       if (!hasContent(ch)) continue;
+      const keys = keysFor(ch);
       ch.content.forEach((it, idx) => {
-        const txt = plain(it.t ?? it.p ?? it.c ?? it.h ?? "");
+        const txt = plain(itemText(it));
         if (txt && txt.toLowerCase().includes(needle) && hits.length < 60) {
-          const key = it.v != null ? "v" + it.v : "i" + idx;
+          const key = keys[idx] || "i" + idx;
           hits.push({ href: `#/${s.book}/${encodeURIComponent(s.num)}/${key}`, ref: it.v != null ? `${label(s.book, s.num)}:${it.v}` : label(s.book, s.num), txt: snippet(txt) });
         }
       });
@@ -350,7 +387,7 @@
     for (const [id, m] of Object.entries(marks)) {
       if (m.n && m.n.toLowerCase().includes(needle)) {
         const [bk, num, key] = id.split("/");
-        hits.unshift({ href: `#/${bk}/${encodeURIComponent(num)}/${key.startsWith("v") ? key : "i" + key.slice(1)}`, ref: "📝 Note · " + refFor(bk, num, key), txt: snippet(m.n) });
+        hits.unshift({ href: `#/${bk}/${encodeURIComponent(num)}/${key}`, ref: "📝 Note · " + refFor(bk, num, key), txt: snippet(m.n) });
       }
     }
     box.innerHTML = hits.length ? hits.map(h => `<a href="${h.href}"><b class="ref">${esc(h.ref)}</b>${mark(h.txt)}</a>`).join("")
@@ -371,6 +408,15 @@
         return;
       }
     }
+    // picture-only pages (no text) aren't stored: jump to the closest earlier page that is
+    const pg = +want;
+    let best = null;
+    for (const s of allSlots()) {
+      for (const it of getChapter(s.book, s.num)?.content || []) {
+        if (it.page != null && +it.page < pg && pg - it.page <= 2 && (!best || +it.page > best.page)) best = { ...s, page: +it.page };
+      }
+    }
+    if (best) { location.hash = `#/${best.book}/${encodeURIComponent(best.num)}/p${best.page}`; toast(`Page ${want} is a picture page`); return; }
     toast(`Page ${want} hasn't been added yet — send a photo of it!`);
   }
 

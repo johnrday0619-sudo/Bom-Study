@@ -1,25 +1,110 @@
 {
-  "chapters": [
-    { "num": "title-page", "title": "Title Page", "short": "Title Page", "content": [] },
-    { "num": "introduction", "title": "Introduction", "short": "Introduction", "content": [] },
+ "chapters": [
+  {
+   "num": "title-page",
+   "title": "Title Page",
+   "short": "Title Page",
+   "content": []
+  },
+  {
+   "num": "introduction",
+   "title": "Introduction",
+   "short": "Introduction",
+   "content": []
+  },
+  {
+   "num": "witnesses",
+   "title": "The Testimony of Three & Eight Witnesses",
+   "short": "The Witnesses",
+   "headLeft": "Three & Eight Witnesses",
+   "content": [
     {
-      "num": "witnesses",
-      "title": "The Testimony of Three & Eight Witnesses",
-      "short": "The Witnesses",
-      "headLeft": "Three & Eight Witnesses",
-      "content": [
-        { "page": 2 },
-        { "h": "The Testimony of Three Witnesses" },
-        { "p": "Be it known unto all nations, kindreds, tongues, and people, unto whom this work shall come: That we, through the grace of God the Father, and our Lord Jesus Christ, have seen the plates which contain this record, which is a record of the people of Nephi, and also of the Lamanites, their brethren, and also of the people of Jared, who came from the tower of which hath been spoken. And we also know that they have been translated by the gift and power of God, for his voice hath declared it unto us; wherefore we know of a surety that the work is true. And we also testify that we have seen the engravings which are upon the plates; and they have been shown unto us by the power of God, and not of man. And we declare with words of soberness, that an angel of God came down from heaven, and he brought and laid before our eyes, that we beheld and saw the plates, and the engravings thereon; and we know that it is by the grace of God the Father, and our Lord Jesus Christ, that we beheld and bear record that these things are true. And it is marvelous in our eyes. Nevertheless, the voice of the Lord commanded us that we should bear record of it; wherefore, to be obedient unto the commandments of God, we bear testimony of these things. And we know that if we are faithful in Christ, we shall rid our garments of the blood of all men, and be found spotless before the judgment-seat of Christ, and shall dwell with him eternally in the heavens. And the honor be to the Father, and to the Son, and to the Holy Ghost, which is one God. Amen." },
-        { "page": 3 },
-        { "sig": ["Oliver Cowdery", "David Whitmer", "Martin Harris"] },
-        { "h": "The Testimony of Eight Witnesses" },
-        { "p": "Be it known unto all nations, kindreds, tongues, and people, unto whom this work shall come: That Joseph Smith, Jun., the translator of this work, has shown unto us the plates of which hath been spoken, which have the appearance of gold; and as many of the leaves as the said Smith has translated we did handle with our hands; and we also saw the engravings thereon, all of which has the appearance of ancient work, and of curious workmanship. And this we bear record with words of soberness, that the said Smith has shown unto us, for we have seen and hefted, and know of a surety that the said Smith has got the plates of which we have spoken. And we give our names unto the world, to witness unto the world that which we have seen. And we lie not, God bearing witness of it." },
-        { "sig": ["Christian Whitmer", "Hiram Page", "Jacob Whitmer", "Joseph Smith, Sen.", "Peter Whitmer, Jun.", "Hyrum Smith", "John Whitmer", "Samuel H. Smith"] },
-        { "c": "IT IS OF great worth to take a careful look at the testimony of the Three Witnesses and the Eight Witnesses. These testimonies stand as powerful witnesses of the Book of Mormon as well as of the Prophet Joseph Smith. The fact that six of these eleven men left the Church but never denied that they had seen the plates gives strong validity to their testimonies. A list of each of these men, accompanied by a note as to whether or not they remained faithful, follows:", "dropcap": true }
-      ]
+     "page": 2
     },
-    { "num": "joseph-smith", "title": "Testimony of the Prophet Joseph Smith", "short": "Joseph Smith", "content": [] },
-    { "num": "explanation", "title": "A Brief Explanation about the Book of Mormon", "short": "Brief Explanation", "content": [] }
-  ]
+    {
+     "banner": "Three & Eight\nWitnesses",
+     "pre": "The Testimony of"
+    },
+    {
+     "h": "The Testimony of Three Witnesses"
+    },
+    {
+     "p": "Be it known unto all nations, kindreds, tongues, and people, unto whom this work shall come: That we, through the grace of God the Father, and our Lord Jesus Christ, have seen the plates which contain this record, which is a record of the people of Nephi, and also of the Lamanites, their brethren, and also of the people of Jared, who came from the tower of which hath been spoken. And we also know that they have been translated by the gift and power of God, for his voice hath declared it unto us; wherefore we know of a surety that the work is true. And we also testify that we have seen the engravings which are upon the plates; and they have been shown unto us by the power of God, and not of man. And we declare with words of soberness, that an angel of God came down from heaven, and he brought and laid before our eyes, that we beheld and saw the plates, and the engravings thereon; and we know that it is by the grace of God the Father, and our Lord Jesus Christ, that we beheld and bear record that these things are true. And it is marvelous in our eyes. Nevertheless, the voice of the Lord commanded us that we should bear record of it; wherefore, to be obedient unto the commandments of God, we bear testimony of these things. And we know that if we are faithful in Christ, we shall rid our garments of the blood of all men, and be found spotless before the judgment-seat of Christ, and shall dwell with him eternally in the heavens. And the honor be to the Father, and to the Son, and to the Holy Ghost, which is one God. Amen."
+    },
+    {
+     "page": 3
+    },
+    {
+     "sig": [
+      "Oliver Cowdery",
+      "David Whitmer",
+      "Martin Harris"
+     ]
+    },
+    {
+     "h": "The Testimony of Eight Witnesses"
+    },
+    {
+     "p": "Be it known unto all nations, kindreds, tongues, and people, unto whom this work shall come: That Joseph Smith, Jun., the translator of this work, has shown unto us the plates of which hath been spoken, which have the appearance of gold; and as many of the leaves as the said Smith has translated we did handle with our hands; and we also saw the engravings thereon, all of which has the appearance of ancient work, and of curious workmanship. And this we bear record with words of soberness, that the said Smith has shown unto us, for we have seen and hefted, and know of a surety that the said Smith has got the plates of which we have spoken. And we give our names unto the world, to witness unto the world that which we have seen. And we lie not, God bearing witness of it."
+    },
+    {
+     "sig": [
+      "Christian Whitmer",
+      "Hiram Page",
+      "Jacob Whitmer",
+      "Joseph Smith, Sen.",
+      "Peter Whitmer, Jun.",
+      "Hyrum Smith",
+      "John Whitmer",
+      "Samuel H. Smith"
+     ]
+    },
+    {
+     "c": "IT IS OF great worth to take a careful look at the testimony of the Three Witnesses and the Eight Witnesses. These testimonies stand as powerful witnesses of the Book of Mormon as well as of the Prophet Joseph Smith. The fact that six of these eleven men left the Church but never denied that they had seen the plates gives strong validity to their testimonies. A list of each of these men, accompanied by a note as to whether or not they remained faithful, follows:",
+     "dropcap": true
+    },
+    {
+     "page": 4
+    },
+    {
+     "c": "## The Three Witnesses\n**Oliver Cowdery: Left the Church, came back later.**\n**David Whitmer: Left the Church, never came back.**\n**Martin Harris: Left the Church, came back later.**\n## The Eight Witnesses\n**Christian Whitmer: Remained faithful.**\n**Jacob Whitmer: Left the Church, never came back.**\n**Peter Whitmer, Junior: Remained faithful.**\n**John Whitmer: Left the Church, never came back.**\n**Hiram Page: Left the Church, never came back.**\n**Joseph Smith, Senior: Remained faithful.**\n**Hyrum Smith: Remained faithful.**\n**Samuel Smith: Remained faithful.**"
+    },
+    {
+     "c": "As you study the testimony of the Three Witnesses, located near the beginning of your Book of Mormon, you will note that theirs is primarily a spiritual witness. They keep it very simple and straightforward, certifying that:\n1. They have seen the plates.\n2. They know that the plates were translated by the gift and power of God.\n3. They heard the voice of God so testifying.\n4. They know the work is true.\n5. They have personally seen the engravings upon the plates, and they were shown them by the power of God.\n6. An angel brought the plates and showed them to the three men.\nIt is interesting to note that both Oliver Cowdery and Martin Harris personally handled the plates as the angel showed them to them, whereas David Whitmer chose not to handle them (see *Investigating the Book of Mormon Witnesses,* by Richard Lloyd Anderson, p. 81)."
+    },
+    {
+     "page": 5
+    },
+    {
+     "c": "As you read the testimony of the Eight Witnesses, you will note that it is primarily a physical witness. In other words, they did not see an angel nor hear the voice of God. Rather, they bear sober witness that:\n1. Joseph Smith showed them the plates.\n2. They had “the appearance of gold” (these were honest, careful men).\n3. They handled the leaves which had been translated.\n4. The engravings had “the appearance of ancient work” (again, very honest and careful wording).\n5. They had seen and lifted the plates.\n6. They knew for certain that Joseph Smith had them in his possession.\nThese two testimonies, one of the Three and one of the Eight, have gone forth and continue to go forth to all the world bearing witness of the Book of Mormon and of the Prophet Joseph Smith. Each of us who prayerfully studies this sacred record can add our testimony to theirs."
+    },
+    {
+     "box": "FOUR DIFFERENT SETS of metal plates or engraved records are spoken of in the Book of Mormon itself. For more information about these sets of plates, see “A Brief Explanation About The Book Of Mormon” in the introductory pages to your Book of Mormon.",
+     "dropcap": true,
+     "ornament": true
+    },
+    {
+     "page": 6
+    },
+    {
+     "box": "The first six books of the Book of Mormon (1 Nephi, 2 Nephi, Jacob, Enos, Jarom, and Omni) are taken from the Small Plates of Nephi. According to 2 Nephi 5:28–33, Nephi began the Small Plates thirty years after Lehi’s family had left Jerusalem. It was to be a special record emphasizing spiritual things and teachings. Another set of plates, known as the Large Plates of Nephi, had been kept since they left Jerusalem. This set contained more of the history and secular records of the people.\nAs we begin our study of First Nephi, we see the importance of the Small Plates of Nephi. For one thing, after Joseph Smith had translated 116 hand-written pages of the Large Plates of Nephi, Martin Harris, who was serving as his scribe, begged him to let him take the precious manuscript pages home to Palmyra, New York, to stop the wagging tongues and gossip which was being spread about Martin. It was said that he had been fooled and taken in by Joseph Smith. After repeated requests by Martin, Joseph allowed him to take the 116 pages. They were lost and never recovered.\nAfter a very difficult period of waiting, Joseph was allowed to take up the work of translating the plates again. We learn from D&C 10:30, 38–41 that Joseph was instructed by the Lord not to retranslate the plates from which the lost 116 manuscript pages had been taken. Rather, he was to translate from the Small Plates of Nephi (which were contained in the gold plates he had taken from Hill Cumorah) to make up for what had been lost. Joseph obeyed, and we have 1 Nephi, 2 Nephi, Jacob, Enos, Jarom, and Omni in place of the material which had been translated from the Large Plates. In fact, we came out ahead because we are now privileged to read and study the more spiritual matters contained in the Small Plates as opposed to the things contained in the Large Plates which covered the same period of time and whose translation was lost with the 116 pages. As usual, the Lord triumphs over Satan’s efforts to halt the work..\nBy the way, the main heading to First Nephi, given in italics at the very beginning of the book starting with *“An account of Lehi,...”* is a direct translation from the plates. However, the headings at the beginning of each chapter, such as *“Nephi begins the record of his people-Lehi sees...”* at the beginning of the first chapter, were written by Elder Bruce R. McConkie of the Quorum of the Twelve Apostles by assignment from the First Presidency, to help us have an overview of each chapter’s contents."
+    },
+    {
+     "page": 7
+    }
+   ]
+  },
+  {
+   "num": "joseph-smith",
+   "title": "Testimony of the Prophet Joseph Smith",
+   "short": "Joseph Smith",
+   "content": []
+  },
+  {
+   "num": "explanation",
+   "title": "A Brief Explanation about the Book of Mormon",
+   "short": "Brief Explanation",
+   "content": []
+  }
+ ]
 }

@@ -101,7 +101,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .scripture { font-family: var(--serif); font-size: var(--font-size); line-height: 1.75; }
 .scripture h2 {
-  font-family: var(--serif); font-size: 1.15em; text-align: center; margin: 1.4em 0 .7em; font-weight: 700;
+  font-family: var(--serif); font-size: 1.1em; text-align: center; margin: 1.6em 0 .8em; font-weight: 700; letter-spacing: .03em;
 }
 .scripture h2:first-child { margin-top: .2em; }
 .scripture .sub { text-align: center; font-style: italic; color: var(--muted); margin: -.3em 0 1em; font-size: .9em; }
@@ -118,11 +118,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   font-family: var(--sans); font-size: .68em; font-weight: 700; text-align: center;
   color: var(--accent); background: var(--accent-soft); border-radius: 6px; vertical-align: .15em;
 }
-.annot {
-  font-style: italic; color: var(--annot); background: var(--annot-bg);
-  border: 1px dashed color-mix(in srgb, var(--annot) 45%, transparent);
-  border-radius: 6px; padding: 0 .3em; white-space: nowrap;
-}
+.annot { font-style: italic; color: var(--annot); }
 body.hide-annot .annot { display: none; }
 .user-note {
   font-family: var(--sans); font-size: 14px; line-height: 1.5; margin-top: 8px;
@@ -133,12 +129,37 @@ body.hide-annot .annot { display: none; }
 .signatures { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 20px; margin: 0 0 1.4em 1.2em; font-size: .92em; }
 .signatures.single { grid-template-columns: 1fr; margin-left: 45%; }
 .commentary {
-  font-family: var(--sans); font-size: calc(var(--font-size) * .88); line-height: 1.65; color: var(--commentary);
-  border-left: 4px solid var(--commentary); padding: 6px 8px 6px 14px; margin-left: -8px; margin-right: -8px;
+  font-family: var(--sans); font-size: calc(var(--font-size) * .86); line-height: 1.65; color: var(--commentary);
+  margin: 0 0 1.2em;
 }
-.commentary.dropcap::first-letter { font-size: 2.6em; float: left; line-height: .85; margin: .08em .1em 0 0; font-weight: 700; }
-.commentary ul { margin: .4em 0; padding-left: 1.2em; }
+.commentary p, .teaching-note p, .sidebar-box p { margin: 0 0 .8em; }
+.commentary p:last-child, .teaching-note p:last-child, .sidebar-box p:last-child { margin-bottom: 0; }
+.commentary.dropcap > p:first-child::first-letter, .sidebar-box.dropcap > p:first-child::first-letter {
+  font-family: var(--serif); font-size: 2.7em; float: left; line-height: .9; margin: .05em .12em 0 0; font-weight: 700;
+}
+.commentary h3 {
+  font-family: var(--sans); font-size: .95em; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+  text-align: center; margin: 1.2em 0 .6em;
+}
+.commentary ol, .teaching-note ol, .sidebar-box ol, .commentary ul { margin: .2em 0 .9em; padding-left: 1.6em; }
+.commentary li, .teaching-note li { margin-bottom: .35em; }
+.teaching-note {
+  font-family: var(--sans); font-size: calc(var(--font-size) * .8); line-height: 1.6; color: var(--muted);
+  margin: -.2em 0 1.3em; padding: 2px 0 2px 14px; border-left: 3px solid var(--line);
+}
+.sidebar-box {
+  font-family: var(--sans); font-size: calc(var(--font-size) * .84); line-height: 1.65;
+  background: var(--accent-soft); border-radius: 14px; padding: 16px 18px; margin: 1.2em 0;
+}
+.sidebar-box .ornament { text-align: center; color: var(--accent); font-size: 1.3em; letter-spacing: .4em; margin-bottom: .5em; opacity: .7; }
+.title-banner { text-align: center; margin: .4em 0 1.6em; padding-bottom: 1.1em; border-bottom: 1px solid var(--line); }
+.tb-pre { font-family: var(--sans); font-size: .62em; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); }
+.tb-mid { font-family: var(--serif); font-size: 1.1em; letter-spacing: .06em; color: var(--accent); }
+.tb-main { font-family: var(--serif); font-size: 2em; font-weight: 700; letter-spacing: .08em; line-height: 1.2; color: var(--accent); text-transform: uppercase; }
+.tb-init { font-size: 1.15em; }
+.verse.para { text-indent: 0; }
 .page-marker {
+  scroll-margin-top: 165px;
   display: flex; align-items: center; gap: 10px; color: var(--muted); font-family: var(--sans);
   font-size: 12px; letter-spacing: .1em; text-transform: uppercase; margin: 1.6em 0 1.2em;
 }
