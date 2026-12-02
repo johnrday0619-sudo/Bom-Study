@@ -19,7 +19,7 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 
 ## Progress
 - Done: pages 2–7 (front matter: the Witnesses), pages 9–171 (1 Nephi 1–22, the whole book), and pages 173–183 in `data/2-nephi.json` (2 Nephi 1 complete, 2 Nephi 2:1–3 plus the true/false quiz and answer key on pages 180–182 and the note on page 183). Pages 8, 13, 148 and 172 are pictures and were skipped.
-- The quiz is kept in the book's printed order (after 2:3) as plain notes, not as a shaded box.
-- **Next: page 184.** Page 183 ends partway through 2 Nephi 2:4, so that verse wasn't added yet. Start the next batch by putting all of verse 4 under the existing `{"page": 183}` marker (after the note about the Atonement working before it was performed), then add `{"page": 184}` and continue. What page 183 shows of verse 4:
+- Owner's request: in 2 Nephi 2 the green note from page 183 (“Just a doctrinal comment, based on verse 3…”) sits right after verse 3, and the true/false quiz and answer key come after it, as plain notes, not a shaded box. The chapter's last item is now the `{"page": 183}` marker.
+- **Next: page 184.** Page 183 ends partway through 2 Nephi 2:4, so that verse wasn't added yet. Start the next batch by putting all of verse 4 under the existing `{"page": 183}` marker (the last item in chapter 2 right now), then add `{"page": 184}` and continue. What page 183 shows of verse 4:
 
 > 4 And thou hast beheld in thy youth his glory [it appears that Jacob saw the Savior while still relatively young]; wherefore, thou art blessed even as they unto whom he shall minister in the flesh; for the Spirit is the same, yesterday, today, and forever [The same plan of salvation has been and always will be used to
