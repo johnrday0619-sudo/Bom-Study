@@ -7,8 +7,9 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 2. Where the photo cuts a word off at the spine, fill it in from context. Verse text can come from the standard Book of Mormon text. Afterwards, tell the owner which words were filled in.
 3. Skip picture-only pages. The owner asked not to include them (pages 8 and 13 so far).
 4. Keep the clean app style. The owner does not want the book's gold banners or brown boxes copied.
-5. Check that the JSON loads and the chapter renders, then commit and push to `main`. Netlify deploys automatically.
-6. Write replies in plain, friendly language. The owner is not a programmer.
+5. Check that the JSON loads and the chapter renders, then commit and push to `main` with **`[skip netlify]` in the commit message**. Each Netlify production deploy costs 15 of the free plan's 300 monthly credits (about 20 deploys a month), and when the credits run out the site is paused until the next cycle, so pushes must not deploy on their own.
+6. Publish to the live app only once per photo session, or when the owner asks, by pushing an empty commit without the tag (`git commit --allow-empty -m "Publish new pages"`). Never push a separate commit just for notes or tooling without `[skip netlify]`.
+7. Write replies in plain, friendly language. The owner is not a programmer.
 
 ## Where the text lives
 - `data/<book>.json`, one file per book. The item types are described in `HOW-TO-ADD-PAGES.md`.
