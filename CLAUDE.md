@@ -18,9 +18,6 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 - Don't hold a verse in two places. If its bracket note continues onto a page not yet photographed, leave the whole verse for the next batch.
 
 ## Progress
-- Done: pages 2–7 (front matter: the Witnesses), pages 9–171 (1 Nephi 1–22, the whole book), and pages 173–279 in `data/2-nephi.json` (2 Nephi 1–17 complete, plus the heading and first intro paragraph of 2 Nephi 18). Pages 8, 13, 148, 172, 191, 192 and 234 are pictures and were skipped.
+- Done: pages 2–7 (front matter: the Witnesses), pages 9–171 (1 Nephi 1–22, the whole book), and pages 173–311 in `data/2-nephi.json` (2 Nephi 1–24 complete, 2 Nephi 25:1–12). Pages 8, 13, 148, 172, 191, 192 and 234 are pictures and were skipped.
 - Owner's request: in 2 Nephi 2 the green note from page 183 (“Just a doctrinal comment, based on verse 3…”) sits right after verse 3, and the true/false quiz and answer key come after it, as plain notes, not a shaded box.
-- **Next: page 280.** Chapter 18 so far holds only `{"page": 279}`, the heading, and the first paragraph of its red intro (a `c` item). Page 279 ends partway through the intro's second paragraph, which was held back. Start the next batch by adding that whole second paragraph to the end of the existing `c` text (after a `
-`), then add `{"page": 280}` and continue with verse 1. What page 279 shows of the second paragraph:
-
-> In contrast to the cruel devastation coming at the hands of the Assyrians, Isaiah invites the people to enjoy the gentle “waters of Shiloah” (verse 6), symbolic of the mercy and kindness of the Savior. If they turn to Christ,
+- **Next: page 312.** Page 311 ends exactly at the end of 2 Nephi 25:12, so just add `{"page": 312}` to the end of chapter 25 and continue (probably with a note or verse 13).
