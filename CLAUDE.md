@@ -18,5 +18,9 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 - Don't hold a verse in two places. If its bracket note continues onto a page not yet photographed, leave the whole verse for the next batch.
 
 ## Progress
-- Done: pages 2–7 (front matter: the Witnesses) and pages 9–117: 1 Nephi 1–15 complete, 1 Nephi 16:1–25 added.
-- **Next: page 118.** Page 117 ends with 1 Nephi 16:25 (a clean break). Page 118 starts with a note on “godly sorrow,” then 2 Corinthians 7:8–11 with bracket notes, then 1 Nephi 16:26, which continues onto page 119. The owner already sent photos of pages 118–119 but asked to leave them for a later batch.
+- Done: pages 2–7 (front matter: the Witnesses) and pages 9–119: 1 Nephi 1–15 complete, 1 Nephi 16:1–29 added.
+- **Next: page 120.** Page 119 ends with Moses 5:5–6 (quoted under the note after 1 Nephi 16:29), then a note that runs onto page 120. That note wasn't added yet. Start the next batch by adding it under the existing `{"page": 119}` marker, after the Moses quote, then continue from page 120:
+
+> Watch, now, as the angel teaches Adam and gives him much additional knowledge and light as a result of his faithful obedience. We will continue to
+
+The rest of Moses 5:7–11 comes on page 120. Add it as more `q` items without a `ref` (the heading “Pearl of Great Price: Moses 5:5–11” is already on the first part).
