@@ -160,7 +160,7 @@
     ch.content.forEach((it, idx) => {
       const id = `i${idx}`;
       if (it.page != null) {
-        html += `<div class="page-marker" id="page-${esc(it.page)}" data-page="${esc(it.page)}">Page ${esc(it.page)}</div>`;
+        html += `<div class="page-marker" id="page-${esc(it.page)}" data-page="${esc(pageLabel(it))}">${esc(pageLabel(it))}</div>`;
       } else if (it.h != null) {
         html += `<h2 id="${id}">${inline(it.h)}</h2>`;
       } else if (it.sub != null) {
@@ -209,19 +209,24 @@
     });
   }
 
+  // The printed book comes in volumes, and each volume starts again at page 1.
+  // A page marker in volume 2 or 3 carries "vol"; volume 1 has none.
+  const volOf = it => +(it.vol || 1);
+  const pageLabel = it => (volOf(it) > 1 ? `Vol. ${volOf(it)} · Page ${it.page}` : `Page ${it.page}`);
+
   let pageObserver;
   function setupPageBadge(pages) {
     const badge = $("#pageBadge");
     if (pageObserver) pageObserver.disconnect();
     if (!pages.length) { badge.hidden = true; return; }
     badge.hidden = false;
-    badge.textContent = `Page ${pages[0]}`;
-    const markers = [...reader.querySelectorAll(".page-marker")];
+    const markersFirst = () => reader.querySelector(".page-marker")?.dataset.page || `Page ${pages[0]}`;
+    badge.textContent = markersFirst();
     const update = () => {
       const top = $(".topbar").getBoundingClientRect().bottom + 40;
-      let p = pages[0];
-      markers.forEach(m => { if (m.getBoundingClientRect().top < top) p = m.dataset.page; });
-      badge.textContent = `Page ${p}`;
+      let p = markersFirst();
+      reader.querySelectorAll(".page-marker").forEach(m => { if (m.getBoundingClientRect().top < top) p = m.dataset.page; });
+      badge.textContent = p;
     };
     window.onscroll = update;
     update();
@@ -260,7 +265,7 @@
   function buildToc() {
     const total = BOOKS.reduce((n, b) => n + data[b.id].chapters.filter(hasContent).length, 0);
     const pages = new Set();
-    BOOKS.forEach(b => data[b.id].chapters.forEach(c => (c.content || []).forEach(i => i.page != null && pages.add(i.page))));
+    BOOKS.forEach(b => data[b.id].chapters.forEach(c => (c.content || []).forEach(i => i.page != null && pages.add(volOf(i) + "-" + i.page))));
     $("#progressText").textContent = `${pages.size} page${pages.size === 1 ? "" : "s"} added · ${total} section${total === 1 ? "" : "s"}`;
 
     $("#tocList").innerHTML = BOOKS.map(b => {
@@ -399,22 +404,31 @@
 
   // ---------- Go to page ----------
   function goToPage() {
-    const n = prompt("Go to page number:");
+    const n = prompt("Go to page number:\n(For volume 2 or 3 you can also type 2-15)");
     if (!n || !n.trim()) return;
-    const want = n.trim();
+    const m = n.trim().match(/^(?:(\d+)\s*[-–:.\/ ]\s*)?(\d+)$/);
+    if (!m) { toast("Please type a page number, like 15 or 2-15"); return; }
+    let vol = m[1] ? +m[1] : null;
+    const want = m[2], pg = +want;
+    const hits = [];
     for (const s of allSlots()) {
-      const ch = getChapter(s.book, s.num);
-      if (!ch) continue;
-      if ((ch.content || []).some(i => String(i.page) === want) || (ch.pages || []).map(String).includes(want)) {
-        location.hash = `#/${s.book}/${encodeURIComponent(s.num)}/p${want}`;
-        return;
+      for (const it of getChapter(s.book, s.num)?.content || []) {
+        if (it.page != null && String(it.page) === want && (vol == null || volOf(it) === vol)) hits.push({ ...s, vol: volOf(it) });
       }
     }
+    const vols = [...new Set(hits.map(h => h.vol))];
+    if (vol == null && vols.length > 1) {
+      const a = prompt(`Page ${want} is in volume ${vols.join(" and volume ")}. Which volume?`, String(vols[vols.length - 1]));
+      if (!a) return;
+      vol = +a;
+    }
+    const hit = hits.find(h => vol == null || h.vol === vol);
+    if (hit) { location.hash = `#/${hit.book}/${encodeURIComponent(hit.num)}/p${want}`; return; }
     // picture-only pages (no text) aren't stored: jump to the closest earlier page that is
-    const pg = +want;
     let best = null;
     for (const s of allSlots()) {
       for (const it of getChapter(s.book, s.num)?.content || []) {
+        if (vol != null && volOf(it) !== vol) continue;
         if (it.page != null && +it.page < pg && pg - it.page <= 2 && (!best || +it.page > best.page)) best = { ...s, page: +it.page };
       }
     }

@@ -18,6 +18,7 @@ A chapter looks like this:
 | Item | Meaning |
 |---|---|
 | `{ "page": 199 }` | A printed page break. Powers the "Page ###" badge and the **Pg #** jump |
+| `{ "page": 12, "vol": 2 }` | A page break in volume 2 (or 3) of the printed set. Each volume starts again at page 1; the app shows "Vol. 2 · Page 12" and **Pg #** asks which volume when a number is in more than one (or accepts `2-12`). Volume 1 markers have no `vol`. |
 | `{ "v": 8, "t": "…" }` | A numbered verse |
 | `{ "p": "…" }` | A paragraph without a verse number |
 | `{ "h": "…" }` / `{ "sub": "…" }` | A heading or an italic subheading |
