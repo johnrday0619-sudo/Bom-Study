@@ -3,7 +3,7 @@
 The owner photographs pages of a printed study edition, about 1200 pages, and sends them in batches. Each batch gets typed into this site **word for word**. The site is published from the `main` branch to Netlify at https://bom-study.netlify.app and installed as an app on the owner's phone.
 
 ## Workflow for each batch of photos
-1. Type every word exactly as printed: spelling, punctuation, curly quotes (“ ” ’), bold, italics, and the book's own typos (for example "the work.." on page 6).
+1. Type every word exactly as printed: spelling, punctuation, curly quotes (“ ” ’), bold, and italics. **Exception (owner's request, Dec 2026):** fix the book's own misspellings and obvious mistakes (doubled periods, wrong or missing letters, mismatched quote marks, unclosed parentheses) automatically, and list every fix in your reply. Leave old or British spellings inside quotes (e.g. “harbours”) and scripture wording alone.
 2. Where the photo cuts a word off at the spine, fill it in from context. Verse text can come from the standard Book of Mormon text. Afterwards, tell the owner which words were filled in.
 3. Skip picture-only pages. The owner asked not to include them (pages 8 and 13 so far).
 4. Keep the clean app style. The owner does not want the book's gold banners or brown boxes copied.
