@@ -18,5 +18,11 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 - Don't hold a verse in two places. If its bracket note continues onto a page not yet photographed, leave the whole verse for the next batch.
 
 ## Progress
-- Done: pages 2–7 (front matter: the Witnesses) and pages 9–58: 1 Nephi 1–8 complete.
-- **Next: page 59.** The 1 Nephi 9 heading and the start of its introduction ("IN 1 NEPHI 1:17, Nephi told us that he…") are at the bottom of page 58, so add chapter 9 starting with a `{"page": 58}` marker, together with page 59.
+- Done: pages 2–7 (front matter: the Witnesses) and pages 9–87: 1 Nephi 1–12 complete, 1 Nephi 13:1–18 added.
+- **Next: page 88.** Page 87 ends partway through a note after 1 Nephi 13:18. It wasn't added yet, so start the next batch by adding this note (under the existing `{"page": 87}` marker, after verse 18), then continue it from page 88:
+
+> There are numerous accounts of the power of God exercised in behalf of George Washington and his soldiers. Time and time again, his ragged and struggling fighters were saved against all odds. In a fascinating article in the October 1987 *Ensign* entitled “Delivered by the Power of God,” Jonathan A. Dibble gives examples of this power. One excerpt from this article follows:
+>
+> “The British soon withdrew from Boston and sailed toward New York. Washington, anticipating this move, marched on New York. There, several events led to another miraculous rescue of the American soldiers. Washington split his command and landed most of his troops on Long Island’s Brooklyn Heights. He had only ten thousand troops to guard a fifteen-mile front, while General Howe embarked approximately fifteen thousand British and Hessian soldiers at Gravesend Bay, Long Island. He left four thousand soldiers behind on Staten Island as reinforcements.... The British, by sailing up the East River, could land troops behind Washington and surround his army. The prospect for the Americans was serious. If Washington were to lose ten thousand men at the outset of the war, the Declaration of Independence would most likely not gain the public support to fuel the fires of freedom.
+>
+> “However, once again the elements intervened. On 26 August 1776, Howe’s reinforcements (the British) were delayed by a strong northeast wind and an ebbing tide that ‘compelled the fleet to drop down the bay and come to
