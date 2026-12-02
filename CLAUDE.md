@@ -5,7 +5,7 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 ## Workflow for each batch of photos
 1. Type every word exactly as printed: spelling, punctuation, curly quotes (“ ” ’), bold, and italics. **Exception (owner's request, Dec 2026):** fix the book's own misspellings and obvious mistakes (doubled periods, wrong or missing letters, mismatched quote marks, unclosed parentheses) automatically, and list every fix in your reply. Leave old or British spellings inside quotes (e.g. “harbours”) and scripture wording alone.
 2. Where the photo cuts a word off at the spine, fill it in from context. Verse text can come from the standard Book of Mormon text. Afterwards, tell the owner which words were filled in.
-3. Skip picture-only pages. The owner asked not to include them (pages 8, 13, 148, 172, 191 and 192 so far).
+3. Skip picture-only pages. The owner asked not to include them (pages 8, 13, 148, 172, 191, 192 and 234 so far).
 4. Keep the clean app style. The owner does not want the book's gold banners or brown boxes copied.
 5. Check that the JSON loads and the chapter renders, then commit and push to `main` with **`[skip netlify]` in the commit message**. Each Netlify production deploy costs 15 of the free plan's 300 monthly credits (about 20 deploys a month), and when the credits run out the site is paused until the next cycle, so pushes must not deploy on their own.
 6. Publish to the live app only once per photo session, or when the owner asks, by pushing an empty commit without the tag (`git commit --allow-empty -m "Publish new pages"`). Never push a separate commit just for notes or tooling without `[skip netlify]`.
@@ -18,8 +18,6 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 - Don't hold a verse in two places. If its bracket note continues onto a page not yet photographed, leave the whole verse for the next batch.
 
 ## Progress
-- Done: pages 2–7 (front matter: the Witnesses), pages 9–171 (1 Nephi 1–22, the whole book), and pages 173–215 in `data/2-nephi.json` (2 Nephi 1–5 complete, 2 Nephi 6:1–10). Pages 8, 13, 148, 172, 191 and 192 are pictures and were skipped.
+- Done: pages 2–7 (front matter: the Witnesses), pages 9–171 (1 Nephi 1–22, the whole book), and pages 173–247 in `data/2-nephi.json` (2 Nephi 1–11 complete). Pages 8, 13, 148, 172, 191, 192 and 234 are pictures and were skipped.
 - Owner's request: in 2 Nephi 2 the green note from page 183 (“Just a doctrinal comment, based on verse 3…”) sits right after verse 3, and the true/false quiz and answer key come after it, as plain notes, not a shaded box.
-- **Next: page 216.** Page 215 ends partway through 2 Nephi 6:11, so that verse wasn't added yet. Start the next batch by putting all of verse 11 under the existing `{"page": 215}` marker (verse 10 is the last item in chapter 6 right now, so just append verse 11 to the end of chapter 6), then add `{"page": 216}` and continue. What page 215 shows of verse 11:
-
-> 11 Wherefore, after they are **driven to and fro,** for thus saith the angel [this is what the angel explained to me], many shall be afflicted in the flesh [they shall suffer much physical suffering],
+- **Next: page 248.** Page 247 ends with 2 Nephi 11:8 and a note, which finishes chapter 11. Start the next batch with `{"page": 248}` at the start of a new chapter 12 (Isaiah chapters begin here).
