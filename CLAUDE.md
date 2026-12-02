@@ -18,9 +18,8 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 - Don't hold a verse in two places. If its bracket note continues onto a page not yet photographed, leave the whole verse for the next batch.
 
 ## Progress
-- Done: pages 2–7 (front matter: the Witnesses) and pages 9–119: 1 Nephi 1–15 complete, 1 Nephi 16:1–29 added.
-- **Next: page 120.** Page 119 ends with Moses 5:5–6 (quoted under the note after 1 Nephi 16:29), then a note that runs onto page 120. That note wasn't added yet. Start the next batch by adding it under the existing `{"page": 119}` marker, after the Moses quote, then continue from page 120:
+- Done: pages 2–7 (front matter: the Witnesses) and pages 9–151 (pages 8, 13 and 148 are pictures and were skipped): 1 Nephi 1–18 complete, 1 Nephi 19:1–24 added, plus the page 151 notes on Isaiah's “manner of prophesying.”
+- **Next: page 152.** Page 151 ends partway through the last EXAMPLE in the long note about Isaiah, which runs onto page 152. That part wasn't added yet. Start the next batch by adding it under the existing `{"page": 151}` marker, as a new `n` item after the note that's already there (it starts with "One last suggestion…"), then continue from page 152:
 
-> Watch, now, as the angel teaches Adam and gives him much additional knowledge and light as a result of his faithful obedience. We will continue to
-
-The rest of Moses 5:7–11 comes on page 120. Add it as more `q` items without a `ref` (the heading “Pearl of Great Price: Moses 5:5–11” is already on the first part).
+> ## EXAMPLE:
+> **“And they thirsted not; he led them through the deserts; he caused the waters to flow out of the rock for them; he clave the rock also and the waters gushed out”** (1 Nephi 20:21). While the Lord literally led the children of Israel through the wilderness and literally caused water to flow out of the rock to quench their thirst and save their lives, there is much symbolic meaning also. For instance, He leads us through the wilderness of sin and
