@@ -19,7 +19,4 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 
 ## Progress
 - Done: pages 2–7 (front matter: the Witnesses) and pages 9–151 (pages 8, 13 and 148 are pictures and were skipped): 1 Nephi 1–18 complete, 1 Nephi 19:1–24 added, plus the page 151 notes on Isaiah's “manner of prophesying.”
-- **Next: page 152.** Page 151 ends partway through the last EXAMPLE in the long note about Isaiah, which runs onto page 152. That part wasn't added yet. Start the next batch by adding it under the existing `{"page": 151}` marker, as a new `n` item after the note that's already there (it starts with "One last suggestion…"), then continue from page 152:
-
-> ## EXAMPLE:
-> **“And they thirsted not; he led them through the deserts; he caused the waters to flow out of the rock for them; he clave the rock also and the waters gushed out”** (1 Nephi 20:21). While the Lord literally led the children of Israel through the wilderness and literally caused water to flow out of the rock to quench their thirst and save their lives, there is much symbolic meaning also. For instance, He leads us through the wilderness of sin and
+- **Next: page 152.** The note that ran from page 151 onto the top of page 152 is now finished (it ends “…quenches our spiritual thirst eternally.”). Page 152 then starts **FIRST NEPHI 20**: begin the new chapter with `{"page": 152}`, then the heading, and continue from there.
