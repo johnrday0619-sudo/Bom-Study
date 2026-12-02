@@ -5,7 +5,7 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 ## Workflow for each batch of photos
 1. Type every word exactly as printed: spelling, punctuation, curly quotes (“ ” ’), bold, and italics. **Exception (owner's request, Dec 2026):** fix the book's own misspellings and obvious mistakes (doubled periods, wrong or missing letters, mismatched quote marks, unclosed parentheses) automatically, and list every fix in your reply. Leave old or British spellings inside quotes (e.g. “harbours”) and scripture wording alone.
 2. Where the photo cuts a word off at the spine, fill it in from context. Verse text can come from the standard Book of Mormon text. Afterwards, tell the owner which words were filled in.
-3. Skip picture-only pages. The owner asked not to include them (pages 8, 13, 148, 172, 191, 192 and 234 so far).
+3. Skip picture-only pages. The owner asked not to include them (pages 8, 13, 148, 172, 191, 192, 234, 357, 358, 364 and 375 so far).
 4. Keep the clean app style. The owner does not want the book's gold banners or brown boxes copied.
 5. Check that the JSON loads and the chapter renders, then commit and push to `main` with **`[skip netlify]` in the commit message**. Each Netlify production deploy costs 15 of the free plan's 300 monthly credits (about 20 deploys a month), and when the credits run out the site is paused until the next cycle, so pushes must not deploy on their own.
 6. Publish to the live app only once per photo session, or when the owner asks, by pushing an empty commit without the tag (`git commit --allow-empty -m "Publish new pages"`). Never push a separate commit just for notes or tooling without `[skip netlify]`.
@@ -18,7 +18,7 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 - Don't hold a verse in two places. If its bracket note continues onto a page not yet photographed, leave the whole verse for the next batch.
 
 ## Progress
-- Done: pages 2–7 (front matter: the Witnesses), pages 9–171 (1 Nephi 1–22, the whole book), and pages 173–343 in `data/2-nephi.json` (2 Nephi 1–29 complete, plus the 2 Nephi 30 heading and intro). Pages 8, 13, 148, 172, 191, 192 and 234 are pictures and were skipped.
+- Done: pages 2–7 (front matter: the Witnesses), pages 9–171 (1 Nephi 1–22, the whole book), and pages 173–363 in `data/2-nephi.json` (all of 2 Nephi), and pages 365–374 in `data/jacob.json` (Jacob 1, Jacob 2:1–23). Pages 8, 13, 148, 172, 191, 192, 234, 357, 358, 364 and 375 are pictures and were skipped.
 - Owner's request: in 2 Nephi 2 the green note from page 183 (“Just a doctrinal comment, based on verse 3…”) sits right after verse 3, and the true/false quiz and answer key come after it, as plain notes, not a shaded box.
-- **Next: page 344.** Page 343 ends partway through the 2nd paragraph of the 2 Nephi 30 intro (the `c` item), right after “…available to all within our sphere of influence.” The next words on page 344 begin “This is …”: append them to that same `c` text (with a space), add `{"page": 344}` after the `c`, then continue with the rest of the intro / verse 1.
+- **Next: page 376.** Page 374 ends after Jacob 2:23 and its green note; page 375 is a picture. Add `{"page": 376}` to the end of Jacob 2 and continue with verse 24. The owner already sent screenshots of about pages 376–407 (16 video frames, not in page order) that were not typed in yet; ask them to resend if needed.
 - Photos can also be screenshots of video frames (two pages per shot); they read fine when cropped and zoomed.
