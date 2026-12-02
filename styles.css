@@ -154,6 +154,9 @@ body.hide-annot .annot { display: none; }
 .scripture-quote p { margin: 0 0 .6em; }
 .scripture-quote p:last-child { margin-bottom: 0; }
 .sq-ref { font-variant: small-caps; font-weight: 600; letter-spacing: .04em; font-size: 1.1em; margin-bottom: .3em; color: var(--accent); }
+.teaching-note h3 {
+  font-family: var(--sans); font-size: 1.15em; font-weight: 600; letter-spacing: .04em; color: var(--text); margin: .2em 0 .4em;
+}
 .sidebar-box {
   font-family: var(--sans); font-size: calc(var(--font-size) * .84); line-height: 1.65;
   background: var(--accent-soft); border-radius: 14px; padding: 16px 18px; margin: 1.2em 0;

@@ -18,5 +18,5 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 - Don't hold a verse in two places. If its bracket note continues onto a page not yet photographed, leave the whole verse for the next batch.
 
 ## Progress
-- Done: pages 2–7 (front matter: the Witnesses) and pages 9–29: 1 Nephi 1–3 complete, plus the 1 Nephi 4 heading and introduction.
-- **Next: page 30.** 1 Nephi 4:1 starts on page 29 but its bracket note ("[In other words, even if Laban…") continues on page 30, so add verse 1 together with page 30.
+- Done: pages 2–7 (front matter: the Witnesses) and pages 9–58: 1 Nephi 1–8 complete.
+- **Next: page 59.** The 1 Nephi 9 heading and the start of its introduction ("IN 1 NEPHI 1:17, Nephi told us that he…") are at the bottom of page 58, so add chapter 9 starting with a `{"page": 58}` marker, together with page 59.
