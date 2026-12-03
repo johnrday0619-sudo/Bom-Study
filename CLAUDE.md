@@ -23,5 +23,5 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 - **Volume 1 ended at page 447.** The printed edition comes in 3 volumes and each starts again at page 1. Every page marker from volume 2 on carries the volume: `{"page": 1, "vol": 2}`. Volume 1 markers have no `vol`. Picture pages to skip are counted per volume (the list above is volume 1).
 - Volume 2 so far (`data/mosiah.json`): pages 2–153 = Mosiah 1:1–26:22. Page 1 has no text (owner confirmed). Volume 2 picture/blank pages skipped: 1, 21, 39, 48.
 - Mosiah 1 holds the “key verses” section (pages 7–14): quoted verses from Mosiah 2–5 as `n` notes with a `## Mosiah 2:16–18 (…)` heading line, NOT `v` items, so Mosiah 1’s verse order stays 1–18.
-- **Next: volume 2, page 154** (Mosiah 26:23 onward). Page 100–101 green notes were unreadable and still need a retake. Owner sends ~6–8 photos per batch now; save/push after every 2–3 photos.
+- **Next: volume 2, page 154** (Mosiah 26:23 onward). Owner sends ~6–8 photos per batch now; save/push after every 2–3 photos.
 - Photos can also be screenshots of video frames (two pages per shot); they read fine when cropped and zoomed.
