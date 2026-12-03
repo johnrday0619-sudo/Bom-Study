@@ -1,1 +1,317 @@
-{ "chapters": [] }
+{
+ "chapters": [
+  {
+   "num": 1,
+   "content": [
+    {
+     "page": 2,
+     "vol": 3
+    },
+    {
+     "banner": "Helaman",
+     "pre": "The Book of"
+    },
+    {
+     "c": "As we begin The Book of Helaman, let’s briefly review and set the stage for what we will be studying.\nWe first met Alma the Elder as a young man in wicked King Noah’s court, as the prophet Abinadi was testifying and teaching (Mosiah 17). Alma was converted and eventually became the leader of the Church, under the direction of King Mosiah II (Mosiah 25:19).\nKing Mosiah’s four sons along with Alma’s son, Alma the Younger, were rebellious when we first met them but were converted when an angel appeared to them (Mosiah 27). Alma the Younger went on to become the next leader of the Church as well as the chief judge or leader of the Nephite nation (Mosiah 29:42).\nThe four sons of Mosiah requested to go on a mission to the Lamanites (Mosiah 28:5–9), and helped bring thousands of Lamanites into the Church over the 14 years of their missionary service. These Lamanite converts were first known as Anti-Nephi-Lehies (Alma 23:17), but later were known as the people of Ammon (Alma 27:26). They were driven out of their own lands by the unbelievers among their people, stirred up by apostate Nephites (Alma 24:1).\nOver the years, the Lamanites, often stirred up by apostate Nephites, came to war against the Nephites and the converted Lamanites (Alma 43–62). During this time of war, Captain Moroni led the Nephite Armies with the help of many righteous chief captains under his command. Captain Moroni is one of the great leaders in the Book of Mormon. We learned much from him about how to conduct war, when war cannot be avoided. Among other things, we learned how to remain righteous and keep the Spirit of the Lord with us under extremely difficult circumstances. It was during these wars that we met the 2000 stripling warriors who were led into numerous battles by their beloved Helaman. They were later joined by 60 more sons of the people of Ammon (Alma 57:6).\nAs we came to the end of the Book of Alma, Captain Moroni turned the defense of the Nephite nation over to his son, Moronihah (Alma 62:43). Captain Moroni died at about age 42–43 (Alma 63:3), which we calculated by using the chronology notes at the bottom of pages 315 and 367 in your Book of Mormon. Alma the Younger’s son, Helaman, who led the 2000 stripling soldiers, died as reported in Alma 62:52. Helaman’s brother, Shiblon, had been keeping a record of the Nephites. Before he died, he turned that responsibility over to Helaman’s son, who was also named Helaman (Alma 63:11).",
+     "dropcap": true
+    },
+    {
+     "page": 3,
+     "vol": 3
+    },
+    {
+     "c": "Thus, the Book of Helaman begins as the record of Helaman, son of Helaman, grandson of Alma the Younger, and great grandson of Alma the Elder.\nHelaman will have two sons which he will name Nephi and Lehi (Helaman 3:21). Helaman will die and his oldest son, Nephi, will become the chief judge (Helaman 3:37). Nephi and Lehi face the same issues that we face in these last days, and we will learn much about spiritual survival and happiness from them.\nFinally, we will meet Samuel the Lamanite in the last four chapters of Helaman. His teachings have many applications to us and to people living in our day.\nAs we begin the Book of Helaman, we will see more warfare between the Lamanites and the Nephites. But, these wars will not be the main focus. Rather, Mormon will show us that internal dissension and corruption are far more dangerous to a nation than outside enemies. Going hand in hand with this is the extreme danger of what we refer to as “secret combinations” or groups who meet secretly to plot assassinations and destruction of the righteous. In our day we could well refer to such people as “terrorists.”\nThis point in the Book of Mormon is only 52 years before the birth of Christ and about 85 years before the destruction of the wicked at the coming of the resurrected Christ to the Nephites. We will find amazing parallels between the conditions among the Nephites leading up to the Savior’s appearance to them and conditions in our day, which will ultimately lead up to the Second Coming of Christ with the accompanying taking up of the righteous and the destruction of the wicked.\nThe table below summarizes some of these parallel conditions, including (1) conditions beyond the Book of Helaman and into Third Nephi and (2) signs of the times for our day. “Signs of the times” are prophecies which will be fulfilled in the last days to alert people that the Second Coming is near."
+    },
+    {
+     "n": "## Comparison between Book of Mormon conditions and our day"
+    },
+    {
+     "page": 4,
+     "vol": 3
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 1:1–13. Political turmoil and overthrow of governments, including political assassinations.\n**Our Day:** D&C 87:6; 88:91. Same thing going on all over the world in our day."
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 1:14; 3 Nephi 3:26. Wars and rumors of wars.\n**Our Day:** D&C 45:26; Matt. 24:6. Wars and rumors of wars."
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 4:4. Many dissenters and apostates leave personal righteousness and join the enemies of the righteous.\n**Our Day:** Many people abandoning the Bible and God’s commandments and seeking to undermine laws and governments which strive to preserve righteous principles."
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 4:12. Widespread personal wickedness and corruption.\n**Our Day:** 2 Timothy 3:1–7. Widespread personal wickedness and corruption."
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 5:14–19. Great success in reactivating members, plus large numbers of converts to the Church.\n**Our Day:** Activation efforts are leading to increased activity and retention rates, plus large numbers of converts to the Church."
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 6:12–14. Members of the Church prosper as a whole and have great joy and much revelation from God, in spite of such gross wickedness all around them.\n**Our Day:** Same thing happening among faithful members today."
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 6:15–16. Increasing wickedness and more political assassinations.\n**Our Day:** Same thing happening throughout the world today."
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 6:17. Materialism and pride take over the majority of society.\n**Our Day:** Same things happening throughout the world today."
+    },
+    {
+     "page": 5,
+     "vol": 3
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 6:22–23. Secret combinations are formed to commit acts of terrorism against society.\n**Our Day:** Terrorists, gangs, etc., are doing the same things throughout the world today."
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 6:31. The majority of society turns away from God and to wickedness.\n**Our Day:** Same things happening throughout the world today."
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 6:35. The Spirit of the Lord begins to withdraw from the Nephites.\n**Our Day:** D&C 63:32. “I am holding my Spirit from the inhabitants of the earth.”"
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 6:38. Government policies and laws etc. are changed to support personal wickedness.\n**Our Day:** Laws are passed which support abortion, adultery, homosexuality, etc., remove God from public meetings, prohibit prayers in government, etc."
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 7:4–6. Rapid take-over of government by unprincipled leaders who set God’s commandments, etc., aside.\n**Our Day:** Same things happening throughout the world today."
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 11:1. Wars everywhere.\n**Our Day:** Same thing happening throughout the world today."
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 11:4–6. People have ignored the gospel preaching, so famine is sent to humble them and reclaim as many as possible back to God.\n**Our Day:** D&C 88:88–90. Natural disasters happening throughout the world today for the same purpose."
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 13:27–28. Many teach that there is no such thing as right and wrong. They gain popularity and large followings.\n**Our Day:** Same thing happening throughout the world today."
+    },
+    {
+     "page": 6,
+     "vol": 3
+    },
+    {
+     "n": "**Book of Mormon:** Helaman 14:6. Many signs and wonders in heaven.\n**Our Day:** D&C 45:40. Many signs and wonders in heaven and on the earth."
+    },
+    {
+     "n": "**Book of Mormon:** 3 Nephi 1:22. Satan tempts people to refuse to believe obvious signs and wonders.\n**Our Day:** 2 Peter 3:3–4. Many people will refuse to believe obvious signs and wonders in the last days."
+    },
+    {
+     "n": "**Book of Mormon:** 3 Nephi 1:23. Much peace among faithful members of the Church.\n**Our Day:** Much peace and happiness among faithful members of the Church."
+    },
+    {
+     "n": "**Book of Mormon:** 3 Nephi 2:14–16. Many Lamanites joined the Church.\n**Our Day:** D&C 49:24. Lamanites “blossom as the rose.” Large numbers join the Church."
+    },
+    {
+     "n": "**Book of Mormon:** 3 Nephi 3:9–10. The wicked claim that their evil works are good works.\n**Our Day:** Same things happening throughout the world today."
+    },
+    {
+     "n": "**Book of Mormon:** 3 Nephi 6:11. Many lawyers were employed in the land.\n**Our Day:** Same things happening throughout the world today."
+    },
+    {
+     "n": "**Book of Mormon:** 3 Nephi 7:2. Society divided up into ethnic groups who were against each other.\n**Our Day:** Same things happening throughout the world today."
+    },
+    {
+     "n": "**Book of Mormon:** 3 Nephi 7:16. Nephi testified boldly to the people.\n**Our Day:** Church leaders today testify boldly to the world as well as to members."
+    },
+    {
+     "n": "**Book of Mormon:** 3 Nephi 7:17–20. People got so wicked that they became angry at Nephi for doing miracles.\n**Our Day:** The wicked get very angry at the leaders of the Church as the Church continues its tremendous growth and service."
+    },
+    {
+     "page": 7,
+     "vol": 3
+    },
+    {
+     "n": "**Book of Mormon:** 3 Nephi 7:22. Many miracles and great outpourings of Spirit among the faithful.\n**Our Day:** The righteous today experience many miracles and great outpourings of the Spirit."
+    },
+    {
+     "n": "**Book of Mormon:** 3 Nephi 7:26. Many baptisms just before the coming of the Lord (recorded in Third Nephi, chapter 8).\n**Our Day:** Convert baptisms continue to increase in unprecedented numbers."
+    },
+    {
+     "n": "We will now proceed to study the Book of Helaman."
+    },
+    {
+     "h": "HELAMAN 1"
+    },
+    {
+     "c": "This chapter moves along quickly through national elections, rebellion, political assassination, attack by outside military forces, surprise attacks on the interior of the Nephite nation, temporary loss of the national capital, and then regaining it. It sounds very similar to world events today. We will continue to use **bold** text to emphasize aspects of the Book of Mormon text.",
+     "dropcap": true
+    },
+    {
+     "v": 1,
+     "t": "And now behold, it came to pass in the commencement of the fortieth year of the reign of the judges over the people of Nephi [about 52 B.C.], there began to be a serious difficulty among the people of the Nephites [internal dissension and attacks on their democracy]."
+    },
+    {
+     "v": 2,
+     "t": "For behold, Pahoran [the chief judge or “president” of the Nephite nation during Captain Moroni’s time] had died, and gone the way of all the earth; therefore there began to be a **serious contention concerning who should have the judgment-seat** [in other words, over who should be the next president (chief judge) of the nation] among the brethren, who were the sons of Pahoran."
+    },
+    {
+     "v": 3,
+     "t": "Now these are their names who did contend for the judgment-seat, who did also cause the people to contend: Pahoran, Paanchi, and Pacumeni."
+    },
+    {
+     "v": 4,
+     "t": "Now these are not all the sons of Pahoran (for he had many), but these are they who did contend for the judgment-seat; therefore, **they did cause three divisions among the people.**"
+    },
+    {
+     "v": 5,
+     "t": "Nevertheless, it came to pass that Pahoran was appointed by the voice of the people to be chief judge and a governor over the people of Nephi. [In other words, they held an election, as a democratic nation, and Pahoran won.]"
+    },
+    {
+     "page": 8,
+     "vol": 3
+    },
+    {
+     "v": 6,
+     "t": "And it came to pass that Pacumeni, when he saw that he could not obtain the judgment-seat, he did unite with the voice of the people."
+    },
+    {
+     "v": 7,
+     "t": "But behold, Paanchi, and that part of the people that were desirous that he should be their governor, was exceedingly wroth [angry]; therefore, he was about to flatter away those people to rise up in rebellion against their brethren [treason—a very dangerous attack on their democratic form of government]."
+    },
+    {
+     "v": 8,
+     "t": "And it came to pass as he was about to do this, behold, he was taken [arrested], and was tried according to the voice of the people [he was given an open and fair trial], and condemned unto death; for **he had raised up in rebellion and sought to destroy the liberty of the people.**"
+    },
+    {
+     "n": "Next comes a very serious downward step for the Nephite nation. We will be introduced to a wicked man named Kishkumen. This is the beginning of secret combinations among the Nephites in this particular era of Nephite history. These secret combinations were inspired by the devil and promoted murder and destruction in order to gain power and disrupt peace."
+    },
+    {
+     "v": 9,
+     "t": "Now when **those people who were desirous that he should be their governor** saw that he was condemned unto death, therefore they **were angry,** and behold, **they sent** forth one **Kishkumen,** even to the judgment-seat of Pahoran, and **murdered Pahoran as he sat upon the judgment-seat.**"
+    },
+    {
+     "v": 10,
+     "t": "And he was pursued by the servants of Pahoran; but behold, so speedy was the flight of Kishkumen that no man could overtake him."
+    },
+    {
+     "n": "We shudder, next, at the blasphemy (complete disrespect and blatant mocking of sacred things) of using the name of God in making this evil covenant to keep this murder secret. Perhaps you’ve noticed that Satan seems to have an evil counterfeit for every good thing sponsored by the gospel of Christ. For example, pagan worship has often included human sacrifice which is a devil-sponsored mockery of the Savior’s voluntary sacrifice to save His people from sin."
+    },
+    {
+     "v": 11,
+     "t": "And he went unto those that sent him, and **they all entered into a covenant** [a secret combination], yea, **swearing by their everlasting Maker,** that they would tell no man that Kishkumen had murdered Pahoran."
+    },
+    {
+     "n": "Watch, next, how the behavior of Kishkumen and his band follows the same pattern which we see among terrorists today."
+    },
+    {
+     "v": 12,
+     "t": "Therefore, **Kishkumen was not known** among the people of Nephi, **for he was in disguise** at the time that he murdered Pahoran. And **Kishkumen and his band, who had covenanted with him, did mingle themselves among the people, in a manner that they all could not be found;** but as many as were found were condemned unto death."
+    },
+    {
+     "page": 9,
+     "vol": 3
+    },
+    {
+     "v": 13,
+     "t": "And now behold, Pacumeni [the brother of the murdered chief judge] was appointed according to the voice of the people [by public election], to be a chief judge and a governor over the people, to reign in the stead of his brother Pahoran; and it was according to his right. And all this was done in the fortieth year of the reign of the judges; and it had an end."
+    },
+    {
+     "n": "We have been dealing with internal problems caused by corrupt citizens. Next, we deal with the threat from external enemies to the nation, who are led by a rebellious Nephite who hates his own people and country."
+    },
+    {
+     "v": 14,
+     "t": "And it came to pass in the forty and first year of the reign of the judges, that the **Lamanites had gathered together an innumerable army of men,** and armed them with swords, and with cimeters and with bows, and with arrows, and with head-plates, and with breastplates, and with all manner of shields of every kind."
+    },
+    {
+     "v": 15,
+     "t": "And they came down again that they might pitch battle against the Nephites. And they were **led by a man whose name was Coriantumr;** and he was a descendant of Zarahemla; and he was a dissenter [one who wanted to undermine the Nephite democracy] from among the Nephites; and he was a large and a mighty man."
+    },
+    {
+     "v": 16,
+     "t": "Therefore, the **king of the Lamanites,** whose name was Tubaloth, who was the son of Ammoron, supposing that Coriantumr, being a mighty man, could stand against the Nephites, with his strength and also with his great wisdom, insomuch that by sending him forth he should gain power over the Nephites—"
+    },
+    {
+     "v": 17,
+     "t": "Therefore he did stir them up to anger, and he did gather together his armies, and **he did appoint Coriantumr to be their leader,** and did cause that they should march down to the land of Zarahemla to battle against the Nephites."
+    },
+    {
+     "n": "Next, we see that internal dissension had seriously weakened the Nephite nation’s defense."
+    },
+    {
+     "v": 18,
+     "t": "And it came to pass that **because of so much contention and so much difficulty in the government, that they had not kept sufficient guards** in the land of Zarahemla; for they had supposed that the Lamanites durst not come into the heart of their lands to attack that great city Zarahemla."
+    },
+    {
+     "v": 19,
+     "t": "But it came to pass that **Coriantumr did march forth at the head of his numerous host, and came upon the inhabitants of the city,** and their march was with such exceedingly great speed that **there was no time for the Nephites to gather together their armies** [a surprise attack]."
+    },
+    {
+     "page": 10,
+     "vol": 3
+    },
+    {
+     "v": 20,
+     "t": "Therefore **Coriantumr** did cut down the watch by the entrance of the city, and did march forth **with his whole army** into the city, and they did slay every one who did oppose them, insomuch that they **did take possession of the whole city.**"
+    },
+    {
+     "v": 21,
+     "t": "And it came to pass that **Pacumeni,** who was the chief judge, **did flee** before Coriantumr, **even to the walls** of the city. And it came to pass that **Coriantumr did smite him against the wall, insomuch that he died.** And thus ended the days of Pacumeni."
+    },
+    {
+     "n": "Perhaps you can see some symbolism in what is happening to the Nephites here in these verses. If we look at Coriantumr as a “type” of Satan, in other words, as symbolic of Satan, we see him going straight for the capital city of the Nephite democracy. As we continue to see symbolism, we can see Lucifer going straight for our “capitals” of media and entertainment as well as our “capitals” of government, in order to inflict maximum damage upon our nation.\nWhile we do not want to become pessimistic and negative, we would be foolish to ignore the education from the past which Mormon is pointing out to us in these verses."
+    },
+    {
+     "v": 22,
+     "t": "And now when **Coriantumr** saw that he was in possession of the city of Zarahemla, and saw that the Nephites had fled before them, and were slain, and were taken, and were cast into prison, and that he **had obtained the possession of the strongest hold in all the land,** his heart took courage insomuch that he was about to go forth against all the land."
+    },
+    {
+     "v": 23,
+     "t": "And now he did not tarry [remain] in the land of Zarahemla, but he did march forth with a large army, even towards the city of Bountiful; for it was his determination to go forth and cut his way through with the sword, that he might obtain the north parts of the land."
+    },
+    {
+     "n": "Just as Coriantumr is moving very quickly, taking advantage of the disorganization of the people, so also Satan is moving very quickly in our day, taking advantage of the spiritual and moral disorganization among people who have abandoned the Bible and other standards which could keep them organized against evil."
+    },
+    {
+     "v": 24,
+     "t": "And, supposing that their greatest strength was in the center of the land, therefore **he did march forth, giving them no time to assemble themselves together** save it were in small bodies; and in this manner they did fall upon them and cut them down to the earth."
+    },
+    {
+     "n": "Next, we see Moronihah (Captain Moroni’s son; see Alma 62:43) develop a strategy to defeat Coriantumr and the Lamanite armies."
+    },
+    {
+     "v": 25,
+     "t": "But behold, **this march of Coriantumr through the center of the land gave Moronihah great advantage over them,** notwithstanding [in spite of] the greatness of the number of the Nephites who were slain."
+    },
+    {
+     "page": 11,
+     "vol": 3
+    },
+    {
+     "v": 26,
+     "t": "For behold, Moronihah had supposed that the Lamanites durst not [would not dare] come into the center of the land, but that they would attack the cities round about in the borders as they had hitherto done [as they had done up to this time]; therefore Moronihah had caused that their strong armies should maintain those parts round about by the borders."
+    },
+    {
+     "v": 27,
+     "t": "But behold, **the Lamanites** were not frightened according to his desire, but they had come into the center of the land, and had taken the capital city which was the city of Zarahemla, and **were marching through the most capital parts of the land,** slaying the people with a great slaughter, both men, women, and children, taking possession of many cities and of many strongholds."
+    },
+    {
+     "n": "The Lamanites’ marching through the main parts of the country, in verse 27, above, could be compared to Satan’s marching through our most prominent and influential media personalities, etc., and the resulting spiritual slaughter which is taking place."
+    },
+    {
+     "v": 28,
+     "t": "But when Moronihah had discovered this, he immediately sent forth Lehi with an army round about to head them before they should come to the land Bountiful."
+    },
+    {
+     "v": 29,
+     "t": "And thus he did; and he did head them [cut them off] before they came to the land Bountiful, and gave unto them battle, insomuch that they began to retreat back towards the land of Zarahemla."
+    },
+    {
+     "v": 30,
+     "t": "And it came to pass that Moronihah did head them in their retreat, and did give unto them battle, insomuch that it became an exceedingly bloody battle; yea, many were slain, and **among the number who were slain Coriantumr was also found.**"
+    },
+    {
+     "v": 31,
+     "t": "And now, behold, **the Lamanites could not retreat** either way, neither on the north, nor on the south, nor on the east, nor on the west, for they were surrounded on every hand by the Nephites."
+    },
+    {
+     "v": 32,
+     "t": "And thus had Coriantumr plunged the Lamanites into the midst of the Nephites, insomuch that they were in the power of the Nephites, and he himself was slain, and the Lamanites did yield themselves into the hands of the Nephites."
+    },
+    {
+     "v": 33,
+     "t": "And it came to pass that **Moronihah took possession of the city of Zarahemla again,** and caused that the Lamanites who had been taken prisoners should depart out of the land in peace."
+    },
+    {
+     "v": 34,
+     "t": "And thus ended the forty and first year of the reign of the judges."
+    }
+   ]
+  }
+ ]
+}
