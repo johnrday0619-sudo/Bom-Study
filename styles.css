@@ -289,3 +289,7 @@ body.theme-dark .sheet-actions .primary { color: #0f1115; }
   #reader { padding-top: 24px; }
   .card { padding: 32px 40px 36px; }
 }
+
+/* Owner asked to hide page numbers (Dec 2026). The markers stay in the data, just not shown. */
+.page-marker { display: none !important; }
+#pageBadge, #goPageBtn { display: none !important; }

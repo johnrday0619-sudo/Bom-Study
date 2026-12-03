@@ -1,6 +1,6 @@
 // Network-first so new pages show up right away when online; the cached copy is used offline
 // or when the site can't be reached (for example if Netlify pauses it).
-const CACHE = "bom-study-v2";
+const CACHE = "bom-study-v3";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "icons/icon-192.png"];
 
 self.addEventListener("install", e => {

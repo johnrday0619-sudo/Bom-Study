@@ -154,7 +154,7 @@
     }
     const pages = ch.pages || ch.content.filter(i => i.page != null).map(i => i.page);
     const verses = ch.content.filter(i => i.v != null).map(i => +i.v);
-    const right = ch.headRight || (verses.length ? `Chapter ${num} (Verses ${Math.min(...verses)}–${Math.max(...verses)})` : (pages.length ? (pages.length > 1 ? `Pages ${pages[0]}–${pages[pages.length - 1]}` : `Page ${pages[0]}`) : ""));
+    const right = ch.headRight || (verses.length ? `Chapter ${num} (Verses ${Math.min(...verses)}–${Math.max(...verses)})` : "");
     html += `<article class="card"><div class="card-head"><span>${esc(ch.headLeft || (book.full || book.name))}</span><span>${esc(right)}</span></div><div class="scripture">`;
 
     const keys = keysFor(ch);
@@ -267,7 +267,7 @@
     const total = BOOKS.reduce((n, b) => n + data[b.id].chapters.filter(hasContent).length, 0);
     const pages = new Set();
     BOOKS.forEach(b => data[b.id].chapters.forEach(c => (c.content || []).forEach(i => i.page != null && pages.add(volOf(i) + "-" + i.page))));
-    $("#progressText").textContent = `${pages.size} page${pages.size === 1 ? "" : "s"} added · ${total} section${total === 1 ? "" : "s"}`;
+    $("#progressText").textContent = `${total} section${total === 1 ? "" : "s"} added`;
 
     $("#tocList").innerHTML = BOOKS.map(b => {
       const d = data[b.id];

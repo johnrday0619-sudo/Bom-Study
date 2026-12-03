@@ -12,6 +12,7 @@ The owner photographs pages of a printed study edition, about 1200 pages, and se
 7. Write replies in plain, friendly language. The owner is not a programmer.
 
 ## Where the text lives
+- **Page numbers are hidden in the app (owner's request, Dec 2026).** `styles.css` hides `.page-marker`, the page badge and the “Pg #” button, and the chapter header and contents count no longer mention pages. Keep adding `{"page": N, "vol": 3}` markers in the data anyway: they track progress and the photos are still matched by page.
 - `data/<book>.json`, one file per book. The item types are described in `HOW-TO-ADD-PAGES.md`.
 - A paragraph that runs across two pages goes after the marker for the page where it starts.
 - A verse printed twice (like 1 Nephi 1:6–16) is simply listed twice. The app gives each copy its own highlight key.
