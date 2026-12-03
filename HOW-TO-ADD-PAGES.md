@@ -35,7 +35,7 @@ A verse that is printed twice in a chapter (like 1 Nephi 1:6–16) can simply be
 
 Picture-only pages are skipped. A paragraph that runs across two pages goes on the page where it starts.
 
-Inside text, `**bold**` shows as bold and `[word]` shows as a blue annotation chip. The **[a]** button hides or shows those chips.
+Inside text, `**bold**` shows as bold, `*italic*` as italic, `***both***` as bold italic and `[word]` shows as a blue annotation chip. The **[a]** button hides or shows those chips.
 
 ## Updating the live site
 
